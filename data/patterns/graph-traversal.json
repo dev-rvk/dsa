@@ -1,0 +1,49 @@
+{
+  "slug": "graph-traversal",
+  "name": "Graph Traversal (BFS/DFS)",
+  "category": "tree",
+  "color": "#2dd4a8",
+  "signals": [
+    "\"Number of islands\", \"connected components\", \"regions\"",
+    "\"Shortest path\" in unweighted graph → BFS",
+    "Cycle detection, topological sort, reachability"
+  ],
+  "problems": [
+    {
+      "name": "Number of Islands",
+      "difficulty": "medium",
+      "leetcodeSlug": "number-of-islands",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Clone Graph",
+      "difficulty": "medium",
+      "leetcodeSlug": "clone-graph",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Course Schedule",
+      "difficulty": "medium",
+      "leetcodeSlug": "course-schedule",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Rotting Oranges",
+      "difficulty": "medium",
+      "leetcodeSlug": "rotting-oranges",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "William Fiset — Graph Theory",
+      "url": "https://www.youtube.com/playlist?list=PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P",
+      "type": "youtube"
+    }
+  ],
+  "order": 5
+}

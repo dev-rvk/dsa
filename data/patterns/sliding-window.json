@@ -1,0 +1,42 @@
+{
+  "slug": "sliding-window",
+  "name": "Sliding Window",
+  "category": "array",
+  "color": "#8b7cf6",
+  "signals": [
+    "\"Contiguous subarray\" or \"substring\" with a constraint",
+    "\"Maximum/minimum length window\" satisfying a condition",
+    "Fixed window size k — max sum, average, product"
+  ],
+  "problems": [
+    {
+      "name": "Longest Substring Without Repeat",
+      "difficulty": "medium",
+      "leetcodeSlug": "longest-substring-without-repeating-characters",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Minimum Window Substring",
+      "difficulty": "hard",
+      "leetcodeSlug": "minimum-window-substring",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Best Time to Buy Stock",
+      "difficulty": "easy",
+      "leetcodeSlug": "best-time-to-buy-and-sell-stock",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Sliding Window",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWeM8BDJmIYDaoQ5zuwyxnfj",
+      "type": "youtube"
+    }
+  ],
+  "order": 1
+}

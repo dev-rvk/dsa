@@ -1,0 +1,49 @@
+{
+  "slug": "bit-manipulation",
+  "name": "Bit Manipulation",
+  "category": "array",
+  "color": "#3b82f6",
+  "signals": [
+    "\"Without arithmetic operators\", XOR to find unique element",
+    "\"Counting bits\", \"power of 2\", \"missing number in range\"",
+    "Problem constraints involve bit positions (bitmask DP, subsets)"
+  ],
+  "problems": [
+    {
+      "name": "Single Number",
+      "difficulty": "easy",
+      "leetcodeSlug": "single-number",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Missing Number",
+      "difficulty": "easy",
+      "leetcodeSlug": "missing-number",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Counting Bits",
+      "difficulty": "easy",
+      "leetcodeSlug": "counting-bits",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Reverse Bits",
+      "difficulty": "easy",
+      "leetcodeSlug": "reverse-bits",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "NeetCode — Bit Manipulation",
+      "url": "https://neetcode.io/roadmap",
+      "type": "website"
+    }
+  ],
+  "order": 14
+}

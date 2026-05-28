@@ -1,0 +1,42 @@
+{
+  "slug": "tries",
+  "name": "Tries (Prefix Trees)",
+  "category": "struct",
+  "color": "#ec4899",
+  "signals": [
+    "Prefix search — autocomplete, IP routing, spell check",
+    "\"Search for words with wildcards\", \"starts with prefix\"",
+    "\"Word search in a grid\" where branching paths matter"
+  ],
+  "problems": [
+    {
+      "name": "Implement Trie",
+      "difficulty": "medium",
+      "leetcodeSlug": "implement-trie-prefix-tree",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Add and Search Words",
+      "difficulty": "medium",
+      "leetcodeSlug": "design-add-and-search-words-data-structure",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Word Search II",
+      "difficulty": "hard",
+      "leetcodeSlug": "word-search-ii",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "NeetCode — Tries",
+      "url": "https://neetcode.io/roadmap",
+      "type": "website"
+    }
+  ],
+  "order": 11
+}

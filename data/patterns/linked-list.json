@@ -1,0 +1,49 @@
+{
+  "slug": "linked-list",
+  "name": "Linked List In-place Ops",
+  "category": "struct",
+  "color": "#ec4899",
+  "signals": [
+    "\"Reverse a linked list / sublist\" — in-place without extra space",
+    "\"Detect cycle\" — fast/slow pointer (Floyd's algorithm)",
+    "\"Find middle\", \"reorder list\", \"merge two sorted lists\""
+  ],
+  "problems": [
+    {
+      "name": "Reverse Linked List",
+      "difficulty": "easy",
+      "leetcodeSlug": "reverse-linked-list",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Linked List Cycle II",
+      "difficulty": "medium",
+      "leetcodeSlug": "linked-list-cycle-ii",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Reorder List",
+      "difficulty": "medium",
+      "leetcodeSlug": "reorder-list",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "LRU Cache",
+      "difficulty": "medium",
+      "leetcodeSlug": "lru-cache",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "NeetCode — Linked Lists",
+      "url": "https://neetcode.io/roadmap",
+      "type": "website"
+    }
+  ],
+  "order": 13
+}

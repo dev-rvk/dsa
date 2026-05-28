@@ -1,0 +1,49 @@
+{
+  "slug": "monotonic-stack",
+  "name": "Monotonic Stack",
+  "category": "struct",
+  "color": "#f47660",
+  "signals": [
+    "\"Next greater element\", \"previous smaller element\"",
+    "\"Largest rectangle in histogram\"",
+    "Daily temperatures, span of stock prices, buildings with a view"
+  ],
+  "problems": [
+    {
+      "name": "Daily Temperatures",
+      "difficulty": "medium",
+      "leetcodeSlug": "daily-temperatures",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Largest Rectangle in Histogram",
+      "difficulty": "hard",
+      "leetcodeSlug": "largest-rectangle-in-histogram",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Next Greater Element",
+      "difficulty": "easy",
+      "leetcodeSlug": "next-greater-element-i",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Car Fleet",
+      "difficulty": "medium",
+      "leetcodeSlug": "car-fleet",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Stack (Monotonic)",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWdeOezg68SKkeLN4-T_jNHd",
+      "type": "youtube"
+    }
+  ],
+  "order": 9
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "heap-top-k",
+  "name": "Heap / Top-K Elements",
+  "category": "struct",
+  "color": "#f47660",
+  "signals": [
+    "\"Find Kth largest/smallest element\"",
+    "\"Top K most frequent\" — anything ranked by frequency",
+    "\"Merge K sorted arrays/lists\", streaming data"
+  ],
+  "problems": [
+    {
+      "name": "Kth Largest Element",
+      "difficulty": "medium",
+      "leetcodeSlug": "kth-largest-element-in-an-array",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Top K Frequent Elements",
+      "difficulty": "medium",
+      "leetcodeSlug": "top-k-frequent-elements",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Merge K Sorted Lists",
+      "difficulty": "hard",
+      "leetcodeSlug": "merge-k-sorted-lists",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Task Scheduler",
+      "difficulty": "medium",
+      "leetcodeSlug": "task-scheduler",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Heap",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWdtY9W22VjnPxG30CXNZpI9",
+      "type": "youtube"
+    }
+  ],
+  "order": 8
+}

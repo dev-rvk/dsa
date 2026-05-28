@@ -1,0 +1,49 @@
+{
+  "slug": "intervals",
+  "name": "Intervals",
+  "category": "array",
+  "color": "#3b82f6",
+  "signals": [
+    "\"Merge overlapping intervals\", \"insert an interval\"",
+    "\"Meeting rooms\" — minimum rooms needed for scheduling",
+    "\"Non-overlapping intervals\" — minimum removals"
+  ],
+  "problems": [
+    {
+      "name": "Merge Intervals",
+      "difficulty": "medium",
+      "leetcodeSlug": "merge-intervals",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Insert Interval",
+      "difficulty": "medium",
+      "leetcodeSlug": "insert-interval",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Meeting Rooms II",
+      "difficulty": "medium",
+      "leetcodeSlug": "meeting-rooms-ii",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Non-Overlapping Intervals",
+      "difficulty": "medium",
+      "leetcodeSlug": "non-overlapping-intervals",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "NeetCode — Intervals",
+      "url": "https://neetcode.io/roadmap",
+      "type": "website"
+    }
+  ],
+  "order": 12
+}

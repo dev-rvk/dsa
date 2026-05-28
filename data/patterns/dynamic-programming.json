@@ -1,0 +1,49 @@
+{
+  "slug": "dynamic-programming",
+  "name": "Dynamic Programming",
+  "category": "dp",
+  "color": "#f59e0b",
+  "signals": [
+    "\"Number of ways to...\", \"minimum cost to...\", \"maximum profit...\"",
+    "Problem has overlapping subproblems and optimal substructure",
+    "Choices at each step affect future choices (0/1 knapsack feel)"
+  ],
+  "problems": [
+    {
+      "name": "Coin Change",
+      "difficulty": "medium",
+      "leetcodeSlug": "coin-change",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Longest Common Subsequence",
+      "difficulty": "medium",
+      "leetcodeSlug": "longest-common-subsequence",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "House Robber",
+      "difficulty": "medium",
+      "leetcodeSlug": "house-robber",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Partition Equal Subset Sum",
+      "difficulty": "medium",
+      "leetcodeSlug": "partition-equal-subset-sum",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — DP (Gold standard)",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWekqhdCPmFohncHwz8TY2Go",
+      "type": "youtube"
+    }
+  ],
+  "order": 6
+}

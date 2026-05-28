@@ -1,0 +1,49 @@
+{
+  "slug": "two-pointers",
+  "name": "Two Pointers",
+  "category": "array",
+  "color": "#8b7cf6",
+  "signals": [
+    "Sorted array or string, find pairs/triplets summing to target",
+    "Problem asks to compare elements from both ends",
+    "Need to remove duplicates or partition in-place"
+  ],
+  "problems": [
+    {
+      "name": "Two Sum II",
+      "difficulty": "medium",
+      "leetcodeSlug": "two-sum-ii-input-array-is-sorted",
+      "completed": true,
+      "notes": ""
+    },
+    {
+      "name": "3Sum",
+      "difficulty": "medium",
+      "leetcodeSlug": "3sum",
+      "completed": true,
+      "notes": ""
+    },
+    {
+      "name": "Container With Most Water",
+      "difficulty": "medium",
+      "leetcodeSlug": "container-with-most-water",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Valid Palindrome",
+      "difficulty": "easy",
+      "leetcodeSlug": "valid-palindrome",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Two Pointers",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWeM8BDJmIYDaoQ5zuwyxnfj",
+      "type": "youtube"
+    }
+  ],
+  "order": 0
+}

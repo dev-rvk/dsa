@@ -1,0 +1,49 @@
+{
+  "slug": "backtracking",
+  "name": "Backtracking",
+  "category": "dp",
+  "color": "#f59e0b",
+  "signals": [
+    "\"Find ALL combinations/permutations/subsets\"",
+    "Constraint satisfaction — N-Queens, Sudoku solver",
+    "DFS with undo — \"explore a path, if invalid go back\""
+  ],
+  "problems": [
+    {
+      "name": "Subsets",
+      "difficulty": "medium",
+      "leetcodeSlug": "subsets",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Permutations",
+      "difficulty": "medium",
+      "leetcodeSlug": "permutations",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Combination Sum",
+      "difficulty": "medium",
+      "leetcodeSlug": "combination-sum",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Word Search",
+      "difficulty": "medium",
+      "leetcodeSlug": "word-search",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Recursion & Backtracking",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWdbOTog8Jxk9XOjzUs3egMP",
+      "type": "youtube"
+    }
+  ],
+  "order": 7
+}

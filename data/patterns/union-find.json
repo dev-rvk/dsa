@@ -1,0 +1,49 @@
+{
+  "slug": "union-find",
+  "name": "Union Find (DSU)",
+  "category": "tree",
+  "color": "#2dd4a8",
+  "signals": [
+    "Dynamic connectivity — \"are these two nodes connected?\"",
+    "\"Number of connected components\" with edges being added",
+    "Detect cycle in undirected graph, Kruskal's MST"
+  ],
+  "problems": [
+    {
+      "name": "Number of Connected Components",
+      "difficulty": "medium",
+      "leetcodeSlug": "number-of-connected-components-in-an-undirected-graph",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Redundant Connection",
+      "difficulty": "medium",
+      "leetcodeSlug": "redundant-connection",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Accounts Merge",
+      "difficulty": "medium",
+      "leetcodeSlug": "accounts-merge",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Min Cost Connect All Points",
+      "difficulty": "medium",
+      "leetcodeSlug": "min-cost-to-connect-all-points",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "NeetCode — Graphs (Union Find section)",
+      "url": "https://neetcode.io/roadmap",
+      "type": "website"
+    }
+  ],
+  "order": 10
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "binary-search",
+  "name": "Binary Search (Variants)",
+  "category": "array",
+  "color": "#3b82f6",
+  "signals": [
+    "Array is sorted or has a monotonic property (not obviously sorted)",
+    "\"Find minimum/maximum value satisfying a condition\"",
+    "\"Search in rotated array\", answer space has a clear lower/upper bound"
+  ],
+  "problems": [
+    {
+      "name": "Search Rotated Array",
+      "difficulty": "medium",
+      "leetcodeSlug": "search-in-rotated-sorted-array",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Koko Eating Bananas",
+      "difficulty": "medium",
+      "leetcodeSlug": "koko-eating-bananas",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Find Min in Rotated",
+      "difficulty": "medium",
+      "leetcodeSlug": "find-minimum-in-rotated-sorted-array",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Median of Two Sorted Arrays",
+      "difficulty": "hard",
+      "leetcodeSlug": "median-of-two-sorted-arrays",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Binary Search",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWeYfhtuKHj-9MpYb6XQJ_f2",
+      "type": "youtube"
+    }
+  ],
+  "order": 3
+}

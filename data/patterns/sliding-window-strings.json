@@ -1,0 +1,42 @@
+{
+  "slug": "sliding-window-strings",
+  "name": "Sliding Window on Strings",
+  "category": "array",
+  "color": "#8b7cf6",
+  "signals": [
+    "\"Find all anagrams\", \"permutation in string\"",
+    "\"Longest substring with at most k distinct chars\"",
+    "Character frequency map + window shrink/grow"
+  ],
+  "problems": [
+    {
+      "name": "Permutation in String",
+      "difficulty": "medium",
+      "leetcodeSlug": "permutation-in-string",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Find All Anagrams",
+      "difficulty": "medium",
+      "leetcodeSlug": "find-all-anagrams-in-a-string",
+      "completed": false,
+      "notes": ""
+    },
+    {
+      "name": "Longest Substring with K Distinct",
+      "difficulty": "medium",
+      "leetcodeSlug": "longest-substring-with-at-most-k-distinct-characters",
+      "completed": false,
+      "notes": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Aditya Verma — Sliding Window",
+      "url": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWeM8BDJmIYDaoQ5zuwyxnfj",
+      "type": "youtube"
+    }
+  ],
+  "order": 2
+}
